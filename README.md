@@ -1,3 +1,10 @@
+# IMPORTANT NOTICE
+
+The current state of this project is pretty rough: the source code is terribly unreadable.
+I haven't abandoned the project, and I do intend to work on it again in the future.
+However, that probably won't happen anytime soon, as I'm currently focusing on Kivy.
+I'd suggest not spending time trying to understand the codebase at this point, as it would be a waste of time.
+
 # AsyncPygame
 
 Let's say you want to do:
